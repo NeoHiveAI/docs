@@ -42,9 +42,7 @@ The tab shows which file is processing and how much of the upload is done.
 
 To replace a document, upload the new version with exactly the same file name. NeoHive replaces the old file and its content.
 
-{% hint style="warning" %}
-When you click the trash icon next to a file, NeoHive deletes the file and its content from the Index right away. NeoHive does not ask you to confirm.
-{% endhint %}
+To remove a document, select the trash icon next to it. NeoHive names the file and asks you to confirm, then deletes the file and its content from the Index. This cannot be undone, so to get the document back you upload it again.
 
 ## Large or scanned files
 
