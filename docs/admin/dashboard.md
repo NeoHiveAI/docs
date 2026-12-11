@@ -64,14 +64,24 @@ On the **Overview** tab, **Indexes** lists every Index in the Hive, including an
 
 While a repository sync is running or waiting, the **Sync Queue** panel lists it above the tabs, whichever tab you are on.
 
+### The stat cards
+
+A row of stat cards sits above the tabs, so it shows whichever tab you are on:
+
+| Card | What it shows |
+|---|---|
+| **Memories** | Every Memory in the Hive |
+| **Saved by agents** | Memories your agents wrote themselves in the last 7 days |
+| **Recalls** | Searches against the Hive in the last 7 days |
+| **Last activity** | The most recent search, saved Memory, or sync |
+
 ### Activity
 
 The **Activity** tab shows what your agents did in the Hive:
 
 | Part | What it shows |
 |---|---|
-| **AT A GLANCE** | **Memories** in the Hive, **Learnings 7d** (Memories your agents stored in the last 7 days), **Queries 7d** (searches in the last 7 days), and **Last activity** |
-| **Recent learnings**, **Recent queries**, **All activity** | The latest Memories, searches, and other events |
+| **Learnings**, **Queries**, **Sync runs** | Memories your agents saved, searches they ran, and repository syncs with the number of files changed |
 | **Tool usage** | Requests from each kind of agent, such as Claude Code or Cursor |
 
 ### Messages on the Hive page
