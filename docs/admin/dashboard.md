@@ -42,36 +42,46 @@ To see a Hive's actions, click the three-dot icon (⋮) on its card. In the side
 |---|---|
 | **Edit** | Changes the Hive's name and icon |
 | **Pin** or **Unpin** | Keeps up to two Hives in a **Pinned** row at the top of the home screen. Only the card menu has this option |
-| **Copy MCP command** | Copies the command that connects Claude Code to this Hive |
+| **Connect a client** | Opens the Hive's **Connections** tab with the install steps showing, where you pick your own agent |
 | **Archive** | Moves the Hive to **Archived**, where you can restore it for 30 days. See [Manage Hives and Indexes](manage.md) |
 | **Delete** | Deletes the Hive and everything in it. See [Manage Hives and Indexes](manage.md) |
 
 ## The Hive page
 
-A Hive page shows how to connect agents to one Hive, the Indexes it searches, and what your agents did in it.
+A Hive page shows how to connect agents to one Hive, the Indexes it searches, and what your agents did in it. It has three tabs: **Overview**, **Connections**, and **Activity**.
 
 ### Install Instructions
 
-**Install Instructions** gives ready-made commands or steps that connect Claude Code, Claude Desktop, ChatGPT, Codex, or Cursor to the Hive. After an agent connects, the section collapses. To see the commands again, click **Reinstall**. For the full steps, see [Connect your agent](../get-started/connect/README.md).
+On the **Connections** tab, **Install Instructions** gives ready-made commands or steps that connect Claude Code, Claude Desktop, ChatGPT, Codex, or Cursor to the Hive. After an agent connects, the section collapses. To see the commands again, click **Reinstall**. For the full steps, see [Connect your agent](../get-started/connect/README.md).
 
 ### Indexes
 
-**Indexes** lists every Index in the Hive, including any [Shared Index](../concepts/glossary.md#shared-index) from another Hive, which has a **Shared** badge. From the list, you can do the following:
+On the **Overview** tab, **Indexes** lists every Index in the Hive, including any [Shared Index](../concepts/glossary.md#shared-index) from another Hive, which has a **Shared** badge. From the list, you can do the following:
 
 - To open an Index, click its row.
 - To add an Index, click **+** next to **Indexes**.
 - To see an Index's actions, point at its row and click the three-dot icon (⋮). For what each action does, see [Manage Hives and Indexes](manage.md).
 
-While a repository sync is running or waiting, the **Sync Queue** panel on the Hive page lists it.
+While a repository sync is running or waiting, the **Sync Queue** panel lists it above the tabs, whichever tab you are on.
+
+### The stat cards
+
+A row of stat cards sits above the tabs, so it shows whichever tab you are on:
+
+| Card | What it shows |
+|---|---|
+| **Memories** | Every Memory in the Hive |
+| **Saved by agents** | Memories your agents wrote themselves in the last 7 days |
+| **Recalls** | Searches against the Hive in the last 7 days |
+| **Last activity** | The most recent search, saved Memory, or sync |
 
 ### Activity
 
-The following parts show what your agents did in the Hive:
+The **Activity** tab shows what your agents did in the Hive:
 
 | Part | What it shows |
 |---|---|
-| **AT A GLANCE** | **Memories** in the Hive, **Learnings 7d** (Memories your agents stored in the last 7 days), **Queries 7d** (searches in the last 7 days), and **Last activity** |
-| **Recent learnings**, **Recent queries**, **All activity** | The latest Memories, searches, and other events |
+| **Learnings**, **Queries**, **Sync runs** | Memories your agents saved, searches they ran, and repository syncs with the number of files changed |
 | **Tool usage** | Requests from each kind of agent, such as Claude Code or Cursor |
 
 ### Messages on the Hive page
