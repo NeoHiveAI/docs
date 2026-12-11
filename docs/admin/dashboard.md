@@ -42,7 +42,7 @@ To see a Hive's actions, click the three-dot icon (⋮) on its card. In the side
 |---|---|
 | **Edit** | Changes the Hive's name and icon |
 | **Pin** or **Unpin** | Keeps up to two Hives in a **Pinned** row at the top of the home screen. Only the card menu has this option |
-| **Copy MCP command** | Copies the command that connects Claude Code to this Hive |
+| **Connect a client** | Opens the Hive's **Connections** tab with the install steps showing, where you pick your own agent |
 | **Archive** | Moves the Hive to **Archived**, where you can restore it for 30 days. See [Manage Hives and Indexes](manage.md) |
 | **Delete** | Deletes the Hive and everything in it. See [Manage Hives and Indexes](manage.md) |
 
