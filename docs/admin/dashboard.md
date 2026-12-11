@@ -48,25 +48,25 @@ To see a Hive's actions, click the three-dot icon (⋮) on its card. In the side
 
 ## The Hive page
 
-A Hive page shows how to connect agents to one Hive, the Indexes it searches, and what your agents did in it.
+A Hive page shows how to connect agents to one Hive, the Indexes it searches, and what your agents did in it. It has three tabs: **Overview**, **Connections**, and **Activity**.
 
 ### Install Instructions
 
-**Install Instructions** gives ready-made commands or steps that connect Claude Code, Claude Desktop, ChatGPT, Codex, or Cursor to the Hive. After an agent connects, the section collapses. To see the commands again, click **Reinstall**. For the full steps, see [Connect your agent](../get-started/connect/README.md).
+On the **Connections** tab, **Install Instructions** gives ready-made commands or steps that connect Claude Code, Claude Desktop, ChatGPT, Codex, or Cursor to the Hive. After an agent connects, the section collapses. To see the commands again, click **Reinstall**. For the full steps, see [Connect your agent](../get-started/connect/README.md).
 
 ### Indexes
 
-**Indexes** lists every Index in the Hive, including any [Shared Index](../concepts/glossary.md#shared-index) from another Hive, which has a **Shared** badge. From the list, you can do the following:
+On the **Overview** tab, **Indexes** lists every Index in the Hive, including any [Shared Index](../concepts/glossary.md#shared-index) from another Hive, which has a **Shared** badge. From the list, you can do the following:
 
 - To open an Index, click its row.
 - To add an Index, click **+** next to **Indexes**.
 - To see an Index's actions, point at its row and click the three-dot icon (⋮). For what each action does, see [Manage Hives and Indexes](manage.md).
 
-While a repository sync is running or waiting, the **Sync Queue** panel on the Hive page lists it.
+While a repository sync is running or waiting, the **Sync Queue** panel lists it above the tabs, whichever tab you are on.
 
 ### Activity
 
-The following parts show what your agents did in the Hive:
+The **Activity** tab shows what your agents did in the Hive:
 
 | Part | What it shows |
 |---|---|
