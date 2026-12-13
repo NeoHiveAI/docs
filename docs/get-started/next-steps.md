@@ -1,0 +1,51 @@
+---
+description: "What to do once your agent is connected: the dashboard's getting started checklist, what each step shows you, and where to go next."
+---
+
+# Now what? Next steps after you connect
+
+Your agent is connected, so what changes? The first time an agent connects to a [Hive](../concepts/glossary.md#hive), the dashboard opens a getting started checklist on that Hive's page. It has three prompts to paste into your agent. Each one shows something NeoHive does that your agent can't do on its own.
+
+The checklist is optional. You can do the steps in any order, or skip them. Each step ticks itself after your agent has done it, so there is nothing to tick by hand.
+
+## The three steps
+
+Each prompt names your own data, such as the name of your repository's [Index](../concepts/glossary.md#index). To copy a prompt, click the copy button next to it, and then paste it into your agent. The following table shows the prompts for a Hive with a repository. A Hive with only documents gets the same three steps, written about your documents instead:
+
+| Step | What you paste | What it shows you |
+| --- | --- | --- |
+| **Ask** | `Using NeoHive, explain how my-repo is structured and what each main folder does.` | Your agent answers from your indexed code, with real file paths. You don't paste any files into the chat. |
+| **Discover** | `Using NeoHive, find the bugs, gaps and security issues in my-repo. Say which files each one is in, and save each finding as a note.` | Your agent reviews your code and saves each finding as a [Memory](../concepts/glossary.md#memory) in the Hive. The findings stay after the chat ends. |
+| **New chat** | `Using NeoHive, what weaknesses were found in my-repo, and which should I fix first?` | A fresh chat already knows what was found. The Memories belong to the Hive, so a teammate's agent finds them too. |
+
+Paste the **New chat** prompt into a new chat, not the one you used for **Discover**. In the same chat, the agent can answer from what it already said, and you don't see the Memories come back.
+
+{% hint style="info" %}
+A step ticks only when your agent uses NeoHive to do it. If a step stays unticked after your agent answers, send your agent the following prompt, and then paste the step's prompt again:
+
+```text
+Check NeoHive before answering.
+```
+{% endhint %}
+
+## Hide the checklist or bring it back
+
+After you close the pop-up, the checklist stays on the Hive page as a card, and the dashboard's home screen shows the same card until every step is done. To open the list again, click the card. To hide it, click the close button (×) on the card. Hiding it hides the card for everyone who uses this NeoHive, on both screens.
+
+To bring a hidden checklist back, follow these steps:
+
+1. In the dashboard, click **Settings**.
+2. On the **General** tab, go to **Tutorials**.
+3. Next to **Getting started checklist**, select the Hive. The list shows only when you have more than one Hive.
+4. Click **Show again**.
+
+The Hive page opens with the checklist. Steps your agent has already done stay ticked.
+
+## After the checklist
+
+The checklist shows NeoHive working on one Index. The pages that follow take each idea further:
+
+* **Add the rest of your context.** More repositories, documents, and team knowledge give your agent more to answer from. See [What to add, and where](../context/what-to-add.md).
+* **Teach your agent as you work.** A correction you give once becomes a Memory the next session uses. See [Teach your agent as you work](../results/teach.md).
+* **Ask for context directly.** Questions like "what did we decide about retries?" get answers from the Hive. See [Ask for context directly](../results/ask-directly.md).
+* **Share the Hive with your team.** Every agent connected to the same Hive gets the same Memories. See [Team workflows](../results/team-workflows.md).

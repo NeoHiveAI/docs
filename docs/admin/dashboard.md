@@ -127,6 +127,7 @@ The Settings screen has the following cards:
 | **Licence Key** | **Manage licence** opens your license status. For more information, see [Licensing](licensing.md) |
 | **Design Partner Licence Agreement** | **View licence** shows the agreement you accepted on first run |
 | **Anonymous Telemetry** | Turn off sharing of anonymized performance data. NeoHive never sends your prompts, code, or Memories |
+| **Tutorials** | **Show again** brings back a Hive's getting started checklist. See [Now what? Next steps after you connect](../get-started/next-steps.md#hide-the-checklist-or-bring-it-back) |
 
 ## Keyboard shortcuts
 
