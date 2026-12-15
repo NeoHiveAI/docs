@@ -21,25 +21,25 @@ Each prompt names your own data, such as the name of your repository's [Index](.
 Paste the **New chat** prompt into a new chat, not the one you used for **Discover**. In the same chat, the agent can answer from what it already said, and you don't see the Memories come back.
 
 {% hint style="info" %}
-A step ticks only when your agent uses NeoHive to do it. If a step stays unticked after your agent answers, send your agent the following prompt, and then paste the step's prompt again:
+A step ticks only after you copy its prompt with the copy button, and only when your agent then uses NeoHive to do it. So work you do before copying a prompt never ticks a step. If a step stays unticked after your agent answers, send your agent the following prompt, and then paste the step's prompt again:
 
 ```text
 Check NeoHive before answering.
 ```
 {% endhint %}
 
-## Hide the checklist or bring it back
+## Hide the checklist or start it again
 
 After you close the pop-up, the checklist stays on the Hive page as a card, and the dashboard's home screen shows the same card until every step is done. To open the list again, click the card. To hide it, click the close button (×) on the card. Hiding it hides the card for everyone who uses this NeoHive, on both screens.
 
-To bring a hidden checklist back, follow these steps:
+To start the checklist again, hidden or not, follow these steps:
 
 1. In the dashboard, click **Settings**.
 2. On the **General** tab, go to **Tutorials**.
 3. Next to **Getting started checklist**, select the Hive. The list shows only when you have more than one Hive.
 4. Click **Show again**.
 
-The Hive page opens with the checklist. Steps your agent has already done stay ticked.
+The Hive page opens with the checklist, and every step starts unticked, so you copy each prompt and run it again. The cards on the Hive page and the home screen are only for a Hive's first run, so they don't come back. To open the checklist again after you close it, click **Show again** in Settings.
 
 ## After the checklist
 
