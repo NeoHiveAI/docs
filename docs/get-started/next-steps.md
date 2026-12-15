@@ -15,7 +15,7 @@ Each prompt names your own data, such as the name of your repository's [Index](.
 | Step | What you paste | What it shows you |
 | --- | --- | --- |
 | **Ask** | `Using NeoHive, explain how my-repo is structured and what each main folder does.` | Your agent answers from your indexed code, with real file paths. You don't paste any files into the chat. |
-| **Discover** | `Using NeoHive, find the 3 biggest bugs, gaps or security issues in my-repo. Say which files each one is in, and save each one as a note.` | Your agent reviews your code and saves each finding as a [Memory](../concepts/glossary.md#memory) in the Hive. The findings stay after the chat ends. |
+| **Discover** | `Using NeoHive, find 2 things worth fixing in my-repo from what its search returns. Say which file each one is in, and save each one as a note.` | Your agent reviews your code and saves each finding as a [Memory](../concepts/glossary.md#memory) in the Hive. The findings stay after the chat ends. |
 | **New chat** | `Using NeoHive, what weaknesses were found in my-repo, and which should I fix first?` | A fresh chat already knows what was found. The Memories belong to the Hive, so a teammate's agent finds them too. |
 
 Paste the **New chat** prompt into a new chat, not the one you used for **Discover**. In the same chat, the agent can answer from what it already said, and you don't see the Memories come back. **New chat** ticks when your agent finds any Memory saved earlier, so it works before **Discover** too if the Hive already has Memories. On a Hive with none, do **Discover** first, so there is something to find.
