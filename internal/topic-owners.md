@@ -54,7 +54,7 @@
 | Importing `CLAUDE.md` and `AGENTS.md` | `context/migrate.md` | `results/teach.md`, `results/team-workflows.md` |
 | Stages of a working session | `results/a-session.md` | |
 | A first guided session | `get-started/first-session.md` | |
-| The dashboard's getting started checklist, waiting for a new Hive to be indexed, fixing a first upload that failed, showing it again from Settings, and where to go after it | `get-started/next-steps.md` | `get-started/first-session.md`, `admin/dashboard.md` |
+| The dashboard's getting started checklist, waiting for a new Hive to be indexed, fixing a first upload that failed, where a failed first sync shows, showing it again from Settings, and where to go after it | `get-started/next-steps.md` | `get-started/first-session.md`, `admin/dashboard.md` |
 | Questions to ask your agent directly | `results/ask-directly.md` | |
 | Everyday habits that improve recall | `results/habits.md` | |
 | Phrasing queries | `results/prompting.md` | `concepts/retrieval.md` |

@@ -45,6 +45,15 @@ If you delete the file and upload nothing, the banner says **my-hive has no file
 1. On the banner, click **Open**.
 2. Click **Open the Index to add a file**.
 
+### If a repository can't be synced
+
+A repository's first sync can fail too, for example when NeoHive can't log in to the repository. If nothing else in your Hive was indexed, the banner says that your Hive could not be indexed. The pop-up shows the error when NeoHive has one. To see the failed sync, do the following:
+
+1. On the banner, click **Open**.
+2. Click **Open the Index to fix it**. The Index opens on its **Sync history** tab.
+
+For more information about each sync error and how to fix it, see [Repository sync issues](../troubleshooting/sync.md).
+
 ## The three steps
 
 Each prompt names your own data, such as the name of your repository's Index. To copy a prompt, click the copy button next to it, and then paste it into your agent. The following table shows the prompts for a Hive with a repository. A Hive with only documents gets the same three steps, written about your documents instead:
