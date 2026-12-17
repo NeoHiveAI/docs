@@ -1,16 +1,53 @@
 ---
-description: "What to do once your agent is connected: the dashboard's getting started checklist, what each step shows you, and where to go next."
+description: "What to do once your agent is connected: the dashboard's getting started checklist, what happens while your Hive is indexed, what each step shows you, and where to go next."
 ---
 
 # Now what? Next steps after you connect
 
-Your agent is connected, so what changes? The first time an agent connects to a [Hive](../concepts/glossary.md#hive), the dashboard opens a getting started checklist on that Hive's page. It has three prompts to paste into your agent. Each one shows something NeoHive does that your agent can't do on its own.
+Your agent is connected, so what changes? When you finish setting up a [Hive](../concepts/glossary.md#hive), or the first time an agent connects to it, the dashboard opens a getting started checklist on that Hive's page. It has three prompts to paste into your agent. Each one shows something NeoHive does that your agent can't do on its own.
 
 The checklist is optional. You can do the steps in any order, or skip them. Each step ticks itself after your agent has done it, so there is nothing to tick by hand.
 
+## While your Hive is indexed
+
+The prompts answer from your own files, so the checklist waits until NeoHive has indexed them. A short document is ready in seconds, and the checklist opens almost at once. A long PDF or a large repository can take several minutes.
+
+In the meantime, the Hive page opens a pop-up named after your Hive, such as **Getting my-hive ready**. The pop-up shows the progress of each [Index](../concepts/glossary.md#index). After you close it, a banner with the same name stays on the Hive page. Once your agent connects, the dashboard's home screen shows the banner too. To see the pop-up again, click **Open** on the banner.
+
+The progress line changes as NeoHive works through your files. The following table shows what each line means:
+
+| Progress line | What NeoHive is doing |
+| --- | --- |
+| `Waiting to start` | Your files are queued, and NeoHive has not started on them yet. |
+| `2 of 5 files done` | NeoHive is reading your files. For uploads, the line also names the file NeoHive is on. |
+| `Making it searchable` | For a repository, NeoHive has read the files and is preparing them for search. |
+| `1 of 2 Indexes ready` | The Hive has several Indexes, and the banner counts how many are done. |
+| `Ready` | NeoHive has indexed every file. |
+
+When every Index is ready, the checklist opens on the Hive page by itself. If you left the page or reloaded it, the checklist opens when you come back.
+
+You can also use the pop-up's buttons while you wait. To learn your way around the dashboard, click **Take the tour while you wait**. The checklist doesn't open on top of the tour. If your Hive is ready when the tour ends, the checklist opens on the Hive page. To see the prompts before indexing finishes, click **Show the prompts now**. The checklist then warns that your agent's answers might miss files that are not ready yet.
+
+### If an upload can't be indexed
+
+Sometimes NeoHive can't read an uploaded file, for example because the file is damaged or protected with a password. If your other files were indexed, the checklist still opens. A note names the file that your agent's answers leave out. To remove that file, go to the **Uploads** tab of its Index.
+
+If none of your uploads could be indexed, the banner says that your Hive could not be indexed. The checklist doesn't open by itself. To see the reason and fix the problem, do the following:
+
+1. On the banner, click **Open**.
+2. Click **Open the Index to fix it**. The Index opens on its **Uploads** tab.
+3. Upload a new copy of the file, or a different file.
+
+When the new file is indexed, the dashboard takes you back to your Hive and opens the checklist. A note in the checklist says `Your new upload worked.`
+
+If you delete the file and upload nothing, the banner says **my-hive has no files yet**. To add a file, do the following:
+
+1. On the banner, click **Open**.
+2. Click **Open the Index to add a file**.
+
 ## The three steps
 
-Each prompt names your own data, such as the name of your repository's [Index](../concepts/glossary.md#index). To copy a prompt, click the copy button next to it, and then paste it into your agent. The following table shows the prompts for a Hive with a repository. A Hive with only documents gets the same three steps, written about your documents instead:
+Each prompt names your own data, such as the name of your repository's Index. To copy a prompt, click the copy button next to it, and then paste it into your agent. The following table shows the prompts for a Hive with a repository. A Hive with only documents gets the same three steps, written about your documents instead:
 
 | Step | What you paste | What it shows you |
 | --- | --- | --- |
@@ -30,7 +67,7 @@ Check NeoHive before answering.
 
 ## Hide the checklist or start it again
 
-After you close the pop-up, the checklist stays on the Hive page as a card, and the dashboard's home screen shows the same card until every step is done. To open the list again, click the card. To hide it, click the close button (×) on the card. Hiding it hides the card for everyone who uses this NeoHive, on both screens.
+After you close the pop-up, the checklist stays on the Hive page as a card, and the dashboard's home screen shows the same card until every step is done. While your Hive is still being indexed, the card shows its progress instead, and you can't hide it. To open the list again, click the card. To hide it, click the close button (×) on the card. Hiding it hides the card for everyone who uses this NeoHive, on both screens.
 
 To start the checklist again, hidden or not, follow these steps:
 
