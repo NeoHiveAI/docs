@@ -26,10 +26,8 @@ Each prompt names your own data, such as the name of your repository's Index, an
 | **Discover** | `Find 2 things worth fixing in my-repo from what its search returns. Say which file each one is in, and save each one as a note.` | Your agent reviews your code and saves each finding as a [Memory](../concepts/glossary.md#memory) in the Hive. The findings stay after the chat ends. |
 | **New chat** | `What weaknesses were found in my-repo, and which should I fix first?` | A fresh chat already knows what was found. The Memories belong to the Hive, so a teammate's agent finds them too. |
 
-Paste the **New chat** prompt into a new chat, not the one you used for **Discover**. In the same chat, the agent can answer from what it already said, and you don't see the Memories come back. **New chat** ticks when your agent finds any Memory saved earlier, so it works before **Discover** too if the Hive already has Memories. On a Hive with none, do **Discover** first, so there is something to find.
-
 {% hint style="info" %}
-A step ticks only after you copy its prompt with the copy button, and only when your agent then uses NeoHive to do it. So work you do before copying a prompt never ticks a step. If a step stays unticked after your agent answers, send your agent the following prompt, and then paste the step's prompt again:
+A step ticks only after you copy its prompt with the copy button and your agent then uses NeoHive to do it. Work done before copying a prompt never ticks a step. A step that stays unticked after your agent answers usually means the agent answered without NeoHive. The following prompt, sent before the step's prompt, makes the agent check NeoHive first:
 
 ```text
 Check NeoHive before answering.
@@ -38,22 +36,15 @@ Check NeoHive before answering.
 
 ## Hide the checklist or start it again
 
-After you close the pop-up, the checklist stays on the Hive page as a card, and the dashboard's home screen shows the same card until every step is done. To open the list again, click the card. To hide it, click the close button (×) on the card. Hiding it hides the card for everyone who uses this NeoHive, on both screens.
+After you close the pop-up, the checklist stays on the Hive page as a card. The dashboard's home screen shows the same card until every step is done. The card opens the list again when you click it. Its close button (×) hides the card on both screens for everyone who uses the same NeoHive.
 
-To start the checklist again, hidden or not, follow these steps:
-
-1. In the dashboard, click **Settings**.
-2. On the **General** tab, go to **Tutorials**.
-3. Next to **Getting started checklist**, select the Hive. The list shows only when you have more than one Hive.
-4. Click **Show again**.
-
-The Hive page opens with the checklist, and every step starts unticked, so you copy each prompt and run it again. The cards on the Hive page and the home screen are only for a Hive's first run, so they don't come back. To open the checklist again after you close it, click **Show again** in Settings.
+**Show again**, under **Tutorials** on the **General** tab of **Settings**, starts a Hive's checklist over, hidden or not. The Hive page opens with the checklist, and every step is unticked again. When you have more than one Hive, a list next to **Show again** chooses the Hive. The cards come only with a Hive's first run, so they don't come back, and **Show again** is the way back to a closed checklist.
 
 ## After the checklist
 
-The checklist shows NeoHive working on one Index. The pages that follow take each idea further:
+The checklist shows NeoHive working on one Index. The following pages take each idea further:
 
-* **Add the rest of your context.** More repositories, documents, and team knowledge give your agent more to answer from. See [What to add, and where](../context/what-to-add.md).
-* **Teach your agent as you work.** A correction you give once becomes a Memory the next session uses. See [Teach your agent as you work](../results/teach.md).
-* **Ask for context directly.** Questions like "what did we decide about retries?" get answers from the Hive. See [Ask for context directly](../results/ask-directly.md).
-* **Share the Hive with your team.** Every agent connected to the same Hive gets the same Memories. See [Team workflows](../results/team-workflows.md).
+* **More context means better answers.** Every repository, document, and piece of team knowledge you add gives your agent more to answer from. For more information, see [What to add, and where](../context/what-to-add.md).
+* **A correction lasts.** A correction you give once becomes a Memory, and the next session uses it. For more information, see [Teach your agent as you work](../results/teach.md).
+* **The Hive answers questions.** A question such as "what did we decide about retries?" gets its answer from the Hive. For more information, see [Ask for context directly](../results/ask-directly.md).
+* **The whole team shares one Hive.** Every agent connected to the same Hive gets the same Memories. For more information, see [Team workflows](../results/team-workflows.md).
