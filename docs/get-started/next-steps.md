@@ -4,9 +4,9 @@ description: "What to do once your agent is connected: the starter prompts to tr
 
 # Now what? Next steps after you connect
 
-When you set up a [Hive](../concepts/glossary.md#hive), or an agent first connects to it, there are three starter prompts to try with NeoHive. They're written for the data in your Hive, a repository or documents, and they name your own [Index](../concepts/glossary.md#index). Each one shows something NeoHive does that your agent can't do on its own.
+When you set up a [Hive](../concepts/glossary.md#hive), or an agent first connects to it, there are three starter prompts to try with NeoHive. Each one shows something NeoHive does that your agent can't do on its own.
 
-The prompts are optional, and you can try them in any order. The dashboard marks each one done after your agent uses NeoHive to answer it.
+The prompts are optional, and you can try them in any order.
 
 ## While your Hive is indexed
 
@@ -18,7 +18,7 @@ If NeoHive can't index some files, the prompts still open and name what your age
 
 ## The starter prompts
 
-A Hive with only documents gets the same three prompts, asked about its documents. The following table shows the prompts for a Hive with a repository, where `my-repo` is your repository's Index:
+The prompts depend on what the Hive holds. For a Hive with a repository, `my-repo` stands for your repository's [Index](../concepts/glossary.md#index), and the prompts are the following:
 
 | Prompt | What you paste | What it shows you |
 | --- | --- | --- |
@@ -26,17 +26,17 @@ A Hive with only documents gets the same three prompts, asked about its document
 | **Discover** | `Find 2 things worth fixing in my-repo from what its search returns. Say which file each one is in, and save each one as a note.` | Your agent reviews your code and saves each finding as a [Memory](../concepts/glossary.md#memory) in the Hive. The findings stay after the chat ends. |
 | **New chat** | `What weaknesses were found in my-repo, and which should I fix first?` | A fresh chat already knows what was found. The Memories belong to the Hive, so a teammate's agent finds them too. |
 
-{% hint style="info" %}
-A prompt that your agent answers without NeoHive isn't marked done. The following prompt, sent first, makes your agent check NeoHive before it answers:
+A Hive with only documents gets the same three prompts, asked about the documents instead of code. In the following prompts, `my-docs` stands for your documents:
 
-```text
-Check NeoHive before answering.
-```
-{% endhint %}
+| Prompt | What you paste | What it shows you |
+| --- | --- | --- |
+| **Ask** | `Explain what is in my-docs and the main points it makes.` | Your agent answers from your indexed documents. You don't paste any files into the chat. |
+| **Discover** | `Find 2 things worth fixing in my-docs from what its search returns. Say where each one is, and save each one as a note.` | Your agent reviews your documents and saves each finding as a Memory in the Hive. The findings stay after the chat ends. |
+| **New chat** | `What problems were found in my-docs, and which should I fix first?` | A fresh chat already knows what was found. The Memories belong to the Hive, so a teammate's agent finds them too. |
 
 ## Hide the prompts or show them again
 
-The prompts stay in a **Getting started checklist** card until every one is done. Hiding the card hides it for everyone who uses the same NeoHive. **Show again** in **Settings** brings a Hive's prompts back at any time, with none marked done.
+The prompts stay in a **Getting started checklist** card until you've tried all three. Hiding the card hides it for everyone who uses the same NeoHive. **Show again** in **Settings** brings a Hive's prompts back at any time.
 
 ## After the starter prompts
 
