@@ -50,7 +50,7 @@ Your agent calls `memory_context` or `memory_recall`, gets the convention back, 
 
 The Memory belongs to the Hive, not to your agent. A teammate who connects Cursor or Codex to the same Hive gets the same convention back.
 
-The dashboard also offers a getting started checklist with three ready-made prompts, filled in with your own Index's name. For more information about the checklist and where to go after your first session, see [Now what? Next steps after you connect](next-steps.md).
+The dashboard also offers three starter prompts, filled in with your own Index's name. For more information about the starter prompts and where to go after your first session, see [Now what? Next steps after you connect](next-steps.md).
 
 {% hint style="info" %}
 If the agent answers without calling a NeoHive tool, send the agent the following prompt:
