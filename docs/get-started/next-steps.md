@@ -1,24 +1,24 @@
 ---
-description: "What to do once your agent is connected: the starter prompts the dashboard offers, what happens while your Hive is indexed, what each prompt shows you, and where to go next."
+description: "What to do once your agent is connected: the starter prompts to try, what happens while your Hive is indexed, what each prompt shows you, and where to go next."
 ---
 
 # Now what? Next steps after you connect
 
-After you set up a [Hive](../concepts/glossary.md#hive), or the first time an agent connects to it, the dashboard offers three starter prompts on that Hive's page. Each prompt is written for the kind of data in the Hive, a repository or documents, and names your own [Index](../concepts/glossary.md#index). Each one shows something NeoHive does that your agent can't do on its own.
+When you set up a [Hive](../concepts/glossary.md#hive), or an agent first connects to it, there are three starter prompts to try with NeoHive. They're written for the data in your Hive, a repository or documents, and they name your own [Index](../concepts/glossary.md#index). Each one shows something NeoHive does that your agent can't do on its own.
 
-The prompts are optional, and you can try them in any order. The dashboard marks each prompt done after your agent has used NeoHive to answer it, so there is nothing to tick by hand.
+The prompts are optional, and you can try them in any order. The dashboard marks each one done after your agent uses NeoHive to answer it.
 
 ## While your Hive is indexed
 
-Your agent answers each prompt from your own files, so the prompts wait until NeoHive has indexed them. A short document is ready in seconds, but a long PDF or a large repository can take several minutes. In the meantime, the Hive page shows the progress of each Index. When every Index is ready, the prompts open by themselves, even if you left the Hive page while you waited.
+Your agent answers the prompts from your own files, so the prompts wait until NeoHive has indexed them. A short document is ready in seconds, but a large repository can take several minutes. When indexing finishes, the prompts open by themselves.
 
-You don't have to wait for indexing to finish. **Take the tour while you wait** walks you through the dashboard and then returns you to the Hive page. The prompts open there after indexing is done. **Show the prompts now** opens them straight away, but your agent's answers might miss files that NeoHive has not indexed yet.
+You don't have to wait. You can take the dashboard tour in the meantime, or open the prompts early. Early answers might miss files that NeoHive hasn't indexed yet.
 
-If NeoHive can't index some of the files, the prompts still open and name what your agent can't search. If NeoHive can't index anything in the Hive, the Hive page says what went wrong and links to the Index where you can fix it. For example, you can upload a new copy of a damaged file there. After NeoHive indexes the new copy, the dashboard takes you back to the Hive page and opens the prompts. For more information about each error and how to fix it, see [Common errors](../troubleshooting/common-errors.md#uploads) and [Repository sync issues](../troubleshooting/sync.md).
+If NeoHive can't index some files, the prompts still open and name what your agent can't search. If NeoHive can't index anything, the dashboard says what went wrong and where to fix it, and the prompts open after the fix is indexed. For more information about each error and how to fix it, see [Common errors](../troubleshooting/common-errors.md#uploads) and [Repository sync issues](../troubleshooting/sync.md).
 
 ## The starter prompts
 
-The prompts for a Hive with only documents ask the same three things about its documents. The following table shows the prompts for a Hive with a repository, where `my-repo` is the name of your repository's Index:
+A Hive with only documents gets the same three prompts, asked about its documents. The following table shows the prompts for a Hive with a repository, where `my-repo` is your repository's Index:
 
 | Prompt | What you paste | What it shows you |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ The prompts for a Hive with only documents ask the same three things about its d
 | **New chat** | `What weaknesses were found in my-repo, and which should I fix first?` | A fresh chat already knows what was found. The Memories belong to the Hive, so a teammate's agent finds them too. |
 
 {% hint style="info" %}
-The dashboard marks a prompt done only after you copy it with its copy button and your agent then uses NeoHive to answer it. Work done before copying a prompt never counts. A prompt that stays unmarked after your agent answers usually means the agent answered without NeoHive. The following prompt, sent before the starter prompt, makes the agent check NeoHive first:
+A prompt that your agent answers without NeoHive isn't marked done. The following prompt, sent first, makes your agent check NeoHive before it answers:
 
 ```text
 Check NeoHive before answering.
@@ -36,9 +36,7 @@ Check NeoHive before answering.
 
 ## Hide the prompts or show them again
 
-After you close the pop-up, the prompts stay on the Hive page in a card titled **Getting started checklist**. The dashboard's home screen shows the same card until every prompt is done. The card opens the prompts again when you click it. Its close button (×) hides the card on both screens for everyone who uses the same NeoHive.
-
-**Show again**, under **Tutorials** on the **General** tab of **Settings**, brings back a Hive's starter prompts, hidden or not, with none marked done. When you have more than one Hive, a list next to **Show again** chooses the Hive. The card comes only with a Hive's first run, so **Show again** is the way back to the prompts after you close them.
+The prompts stay in a **Getting started checklist** card until every one is done. Hiding the card hides it for everyone who uses the same NeoHive. **Show again** in **Settings** brings a Hive's prompts back at any time, with none marked done.
 
 ## After the starter prompts
 
