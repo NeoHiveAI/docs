@@ -4,21 +4,21 @@ description: "What to do once your agent is connected: the dashboard's getting s
 
 # Now what? Next steps after you connect
 
-Your agent is connected, so what changes? When you finish setting up a [Hive](../concepts/glossary.md#hive), or the first time an agent connects to it, the dashboard opens a getting started checklist on that Hive's page. It has three prompts to paste into your agent. Each one shows something NeoHive does that your agent can't do on its own.
+When you finish setting up a [Hive](../concepts/glossary.md#hive), or the first time an agent connects to it, the dashboard opens a getting started checklist on that Hive's page. The checklist has three prompts for your agent, and each one shows something NeoHive does that your agent can't do on its own.
 
 The checklist is optional. You can do the steps in any order, or skip them. Each step ticks itself after your agent has done it, so there is nothing to tick by hand.
 
 ## While your Hive is indexed
 
-The prompts answer from your own files, so the checklist waits until NeoHive has indexed them. A short document is ready in seconds, but a long PDF or a large repository can take several minutes. In the meantime, the Hive page shows the progress of each [Index](../concepts/glossary.md#index). When every Index is ready, the checklist opens by itself, even if you left the Hive page while you waited.
+Your agent answers each prompt from your own files, so the checklist waits until NeoHive has indexed them. A short document is ready in seconds, but a long PDF or a large repository can take several minutes. In the meantime, the Hive page shows the progress of each [Index](../concepts/glossary.md#index). When every Index is ready, the checklist opens by itself, even if you left the Hive page while you waited.
 
-You don't have to wait for it. To learn your way around the dashboard first, click **Take the tour while you wait**. When the tour ends, you return to the Hive page, and the checklist opens once indexing is done. To try the prompts early, click **Show the prompts now**. Your agent's answers might then miss files that NeoHive has not indexed yet.
+You don't have to wait for indexing to finish. **Take the tour while you wait** walks you through the dashboard and then returns you to the Hive page. The checklist opens there after indexing is done. **Show the prompts now** opens the checklist straight away, but your agent's answers might miss files that NeoHive has not indexed yet.
 
-If only some files could not be indexed, the checklist still opens and names what your agent can't search. If nothing in the Hive could be indexed, the Hive page says what went wrong. It also links to the Index where you can fix it. For example, you can upload a new copy of a damaged file. When the new copy is indexed, the dashboard takes you back to the Hive page and opens the checklist. For more information about each error and how to fix it, see [Common errors](../troubleshooting/common-errors.md#uploads) and [Repository sync issues](../troubleshooting/sync.md).
+If NeoHive can't index some of the files, the checklist still opens and names what your agent can't search. If NeoHive can't index anything in the Hive, the Hive page says what went wrong and links to the Index where you can fix it. For example, you can upload a new copy of a damaged file there. After NeoHive indexes the new copy, the dashboard takes you back to the Hive page and opens the checklist. For more information about each error and how to fix it, see [Common errors](../troubleshooting/common-errors.md#uploads) and [Repository sync issues](../troubleshooting/sync.md).
 
 ## The three steps
 
-Each prompt names your own data, such as the name of your repository's Index. To copy a prompt, click the copy button next to it, and then paste it into your agent. The following table shows the prompts for a Hive with a repository. A Hive with only documents gets the same three steps, written about your documents instead:
+Each prompt names your own data, such as the name of your repository's Index, and has its own copy button. A Hive with only documents gets the same three steps, written about its documents. The following table shows the prompts for a Hive with a repository:
 
 | Step | What you paste | What it shows you |
 | --- | --- | --- |
