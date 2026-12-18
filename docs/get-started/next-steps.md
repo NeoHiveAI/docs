@@ -1,12 +1,20 @@
 ---
-description: "What to do once your agent is connected: the starter prompts to try, what each one shows you, and where to go next."
+description: "What to do once your agent is connected: the starter prompts to try, what happens while your Hive is indexed, what each prompt shows you, and where to go next."
 ---
 
 # Now what? Next steps after you connect
 
-When an agent first connects to a [Hive](../concepts/glossary.md#hive), there are three starter prompts to try with NeoHive. Each one shows something NeoHive does that your agent can't do on its own.
+When you set up a [Hive](../concepts/glossary.md#hive), or an agent first connects to it, there are three starter prompts to try with NeoHive. Each one shows something NeoHive does that your agent can't do on its own.
 
 The prompts are optional, and you can try them in any order.
+
+## While your Hive is indexed
+
+Your agent answers the prompts from your own files, so the prompts wait until NeoHive has indexed them. A short document is ready in seconds, but a large repository can take several minutes. When indexing finishes, the prompts open by themselves.
+
+You don't have to wait. You can take the dashboard tour in the meantime, or open the prompts early. Early answers might miss files that NeoHive hasn't indexed yet.
+
+If NeoHive can't index some files, the prompts still open and name what your agent can't search. If NeoHive can't index anything, the dashboard says what went wrong and where to fix it, and the prompts open after the fix is indexed. For more information about each error and how to fix it, see [Common errors](../troubleshooting/common-errors.md#uploads) and [Repository sync issues](../troubleshooting/sync.md).
 
 ## The starter prompts
 
