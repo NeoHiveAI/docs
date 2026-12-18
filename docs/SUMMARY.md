@@ -14,6 +14,7 @@
   * [ChatGPT](get-started/connect/chatgpt.md)
   * [Claude Desktop and other MCP apps](get-started/connect/desktop-apps.md)
 * [Your first session](get-started/first-session.md)
+* [Now what? Next steps after you connect](get-started/next-steps.md)
 
 ## Core concepts
 
